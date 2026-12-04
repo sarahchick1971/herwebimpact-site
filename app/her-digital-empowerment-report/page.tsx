@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { sharedOpenGraph } from '@/lib/seo';
 import Link from 'next/link';
+import ReportContents from '@/components/ReportContents';
 import LargerTextButton from '@/components/LargerTextButton';
 
 export const metadata: Metadata = {
@@ -25,6 +26,7 @@ export default function ReportPage() {
       <section className="page-head on-dark"><div className="wrap"><p className="kicker" style={{color: "var(--brand)"}}>Evaluation report</p><h1 tabIndex={-1}>Her Digital Empowerment Cardiff<span className="stop">.</span></h1><p>What we did, what changed and what we learned. Written in plain English.</p></div></section>
       <div style={{background: "#111827"}}><svg className="edge" aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none"><path d="M0 80 Q600 -70 1200 80 V90 H0 Z" fill="#fff"/></svg></div>
       <article className="report">
+      <div className="report-body">
       <section className="sec" style={{paddingBottom: "24px"}}><div className="wrap narrow">
         <div className="tools" role="group" aria-label="Reading options">
           <LargerTextButton />
@@ -41,6 +43,9 @@ export default function ReportPage() {
             <li>The course was paid for by <strong>The National Lottery Community Fund</strong>.</li>
           </ul>
         </div>
+        </div>
+      </div></section>
+      <div className="toc-rail"><div className="wrap">
         <nav aria-label="In this report" className="toc"><h2>In this report</h2><ol>
           <li><a href="#r-why" data-jump="r-why">Why we ran this course</a></li>
           <li><a href="#r-did" data-jump="r-did">What we did</a></li>
@@ -50,8 +55,8 @@ export default function ReportPage() {
           <li><a href="#r-next" data-jump="r-next">What happens next</a></li>
           <li><a href="#r-thanks" data-jump="r-thanks">Thank you</a></li>
         </ol></nav>
-        </div>
-      </div></section>
+      <ReportContents />
+      </div></div>
 
       <section className="sec rsec"><div className="wrap narrow">
         <h2 id="r-why" tabIndex={-1}>1. Why we ran this course</h2>
@@ -127,6 +132,7 @@ export default function ReportPage() {
         <h3>Need this report another way?</h3>
         <p>We can send this report in large print, as a Word document or in another format. Email <a href="mailto:hello@herwebimpact.org.uk">hello@herwebimpact.org.uk</a> or call <a href="tel:+447482501775">07482 501 775</a>.</p>
       </div></section>
+      </div>
       </article>
     </div>
   );
