@@ -1,14 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  eslint: {
-    ignoreDuringBuilds: true,
+  // Addresses from the old website, sent to the matching new page so
+  // existing Google results and shared links keep working.
+  async redirects() {
+    return [
+      { source: '/gallery', destination: '/our-impact', permanent: true },
+    ];
   },
-  typescript: {
-    ignoreBuildErrors: true,
-  },
-  images: {
-    unoptimized: true,
-  },
-}
+};
 
-export default nextConfig
+export default nextConfig;
