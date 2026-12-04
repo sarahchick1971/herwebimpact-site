@@ -91,7 +91,7 @@ Two kinds are set up.
 
 **Vercel Web Analytics and Speed Insights** (no cookies, always on). They only send data on the live Vercel site. To switch them on, open the project on vercel.com and enable Web Analytics and Speed Insights on their tabs, then redeploy.
 
-**Google Analytics 4** (uses cookies, so it only loads after a visitor accepts analytics cookies). Create a GA4 web data stream for the site, then set `NEXT_PUBLIC_GA_MEASUREMENT_ID` to its measurement ID (starts with `G-`) in Vercel under Project > Settings > Environment Variables, and redeploy. Nothing loads until that is set. `env.example` lists the settings.
+**Google Analytics 4** (uses cookies, so it only loads after a visitor accepts analytics cookies). The property is "Her Web Impact CIC" under hello@herwebimpact.org.uk, measurement ID `G-C1PD5W47E3`. The ID is set in `components/Analytics.tsx`, so nothing needs setting on Vercel. To use a different property, set `NEXT_PUBLIC_GA_MEASUREMENT_ID` on Vercel or in `.env.local`.
 
 Besides page views, Google Analytics records two custom events: `contact_click` (email and phone links) and `register_interest` (the "Register your interest" buttons). To record another, call `trackEvent('name')` from `lib/track.ts`.
 
