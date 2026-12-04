@@ -93,7 +93,7 @@ export default function HomePage() {
             <h2>Free digital skills courses that build confidence</h2>
             <ul>
               <li><Link href="/programmes">Her Digital Empowerment</Link></li>
-              <li><Link href="/programmes">Digital skills for work</Link></li>
+              <li><Link href="/programmes">Get Job-Ready Online</Link></li>
               <li><Link href="/programmes">Their Future, Their Identity</Link></li>
             </ul>
             <p className="push"><Link className="btn" href="/programmes">See our digital skills programmes</Link></p>

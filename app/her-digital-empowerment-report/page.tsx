@@ -117,7 +117,7 @@ export default function ReportPage() {
         <h2 id="r-next" tabIndex={-1}>6. What happens next</h2>
         <p>We will use what we learned to plan our future courses.</p>
         <p>We will share these findings with our community partners.</p>
-        <p>We are planning a follow-on course called Digital skills for work. <Link href="/contact">Contact us to hear when dates are announced</Link>.</p>
+        <p>We are planning a follow-on course called Get Job-Ready Online. <Link href="/contact">Contact us to hear when dates are announced</Link>.</p>
       </div></section>
 
       <section className="sec rsec"><div className="wrap narrow">
