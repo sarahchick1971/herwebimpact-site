@@ -6,9 +6,10 @@ import { getCookieChoice, onCookieChoiceChange } from '@/lib/cookies';
 import { trackEvent } from '@/lib/track';
 
 // Google Analytics (GA4). It sets cookies, so it only loads after the visitor accepts
-// analytics cookies. Set NEXT_PUBLIC_GA_MEASUREMENT_ID (for example G-XXXXXXXXXX) on the
-// host or in .env.local. Nothing loads if it is not set.
-const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+// analytics cookies. The measurement ID is not secret (it appears in the page for every
+// visitor), so it is set here. NEXT_PUBLIC_GA_MEASUREMENT_ID on the host or in .env.local
+// overrides it, for example to point at a test property.
+const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-C1PD5W47E3';
 
 declare global {
   interface Window {
